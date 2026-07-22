@@ -1,0 +1,1 @@
+{"site":"52","servers":61,"server_mods":{"5X5":28,"RETAKE":0,"RANDOM SKILLS":24,"DUELS":8,"DEATHMATCH":0,"FPS+":0,"AWP":1,"AK-47":0,"USP":0,"DEAGLE":0,"BHOP":0}}
